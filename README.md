@@ -1,2 +1,2 @@
-# Exploratory-Data-Analysis
-Movie Rating
+Movie Rating Data Set
+Exploratory Data Analysis
